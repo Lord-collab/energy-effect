@@ -1,0 +1,103 @@
+# «ЭнергоЭффект»: сервер и база на VPS
+#
+# Зачем: приложение открывается из любой сети (мобильный интернет, чужой
+# Wi-Fi, раздача с телефона). Ноутбук сервером быть не может — до него нет
+# постоянного адреса, а после каждой смены сети меняется IP.
+#
+# Что поднимается:
+#   db      — MariaDB 11.4, наружу порт НЕ открывается;
+#   migrate — Liquibase: разворачивает схему из changelog-master.xml;
+#   seed    — Liquibase: заливает данные из changelog-seed.xml;
+#   api     — Ktor-сервер, наружу отдаётся порт 8080.
+#
+# Запуск:  docker compose up -d
+# Журнал:  docker compose logs -f api
+# Остановка: docker compose down   (данные остаются в томе db_data)
+
+name: energy-effect
+
+services:
+  db:
+    image: mariadb:11.4
+    restart: unless-stopped
+    environment:
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:?задайте DB_ROOT_PASSWORD в .env}
+      MARIADB_DATABASE: energy_effect_practice
+      MARIADB_USER: energy
+      MARIADB_PASSWORD: ${DB_PASSWORD:?задайте DB_PASSWORD в .env}
+    volumes:
+      - db_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  # Changelog'и и JDBC-драйвер MariaDB кладёт сюда prepare.ps1.
+  migrate:
+    image: liquibase/liquibase:5.0.4
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - ./liquibase:/liquibase/changelog:ro
+      - ./liquibase/lib:/liquibase/lib:ro
+    working_dir: /liquibase/changelog
+    command:
+      - --url=jdbc:mariadb://db:3306/energy_effect_practice
+      - --username=root
+      - --password=${DB_ROOT_PASSWORD}
+      - --changelog-file=changelog-master.xml
+      - update
+
+  seed:
+    image: liquibase/liquibase:5.0.4
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    volumes:
+      - ./liquibase:/liquibase/changelog:ro
+      - ./liquibase/lib:/liquibase/lib:ro
+    working_dir: /liquibase/changelog
+    command:
+      - --url=jdbc:mariadb://db:3306/energy_effect_practice
+      - --username=root
+      - --password=${DB_ROOT_PASSWORD}
+      - --changelog-file=changelog-seed.xml
+      - update
+
+  api:
+    image: eclipse-temurin:21-jre
+    restart: unless-stopped
+    depends_on:
+      seed:
+        condition: service_completed_successfully
+    environment:
+      SERVER_HOST: 0.0.0.0
+      SERVER_PORT: 8080
+      DB_HOST: db
+      DB_PORT: 3306
+      DB_NAME: energy_effect_practice
+      DB_USER: energy
+      DB_PASSWORD: ${DB_PASSWORD}
+      JWT_SECRET: ${JWT_SECRET:?задайте JWT_SECRET в .env}
+      TARIFF_BYN_PER_KWH: ${TARIFF_BYN_PER_KWH:-0.2581}
+      CORS_HOSTS: ${CORS_HOSTS:-localhost:8080,127.0.0.1:8080}
+      LLM_BASE_URL: ${LLM_BASE_URL:-https://openrouter.ai/api/v1}
+      LLM_MODEL: ${LLM_MODEL:-}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+    volumes:
+      # Собранный сервер кладёт сюда prepare.ps1
+      - ./api:/app:ro
+    command:
+      - java
+      - -Dfile.encoding=UTF-8
+      - -Denergy.log.dir=/tmp/energy-logs
+      - -cp
+      - /app/lib/*
+      - com.energyeffect.server.ApplicationKt
+    ports:
+      - "8080:8080"
+
+volumes:
+  db_data:

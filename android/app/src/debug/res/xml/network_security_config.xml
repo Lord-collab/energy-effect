@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Конфигурация сетевой безопасности для ОТЛАДОЧНОЙ сборки.
+
+    Сервер на компьютере разработчика доступен телефону по обычному HTTP
+    (без TLS), поэтому в debug-сборке разрешён незашифрованный трафик.
+    Эта версия файла перекрывает src/main/res/xml/network_security_config.xml
+    только для варианта debug.
+
+    В release-сборке действует строгая конфигурация из src/main/res:
+    там разрешён только HTTPS.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

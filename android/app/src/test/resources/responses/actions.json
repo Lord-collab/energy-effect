@@ -1,0 +1,222 @@
+[
+    {
+        "id": 7,
+        "code": "SA_LIGHT_OFF",
+        "actionKind": "DISABLE",
+        "title": "Выключать свет, выходя из комнаты",
+        "description": "Освещение пустой комнаты — чистая потеря энергии",
+        "comfortCost": 0,
+        "costRub": 0.0,
+        "paybackNote": "Затрат не требует — экономия 73.5 кВт·ч/год сразу",
+        "applianceCount": 4
+    },
+    {
+        "id": 12,
+        "code": "SA_AC_25",
+        "actionKind": "REGULATE",
+        "title": "Держать кондиционер на 25 °C",
+        "description": "Комфортный диапазон 24–26 °C: каждый градус ниже добавляет около 10 % расхода",
+        "comfortCost": 1,
+        "costRub": 0.0,
+        "paybackNote": "Затрат не требует — экономия 265.0 кВт·ч/год сразу",
+        "applianceCount": 2
+    },
+    {
+        "id": 15,
+        "code": "SA_DIMMER_ZONES",
+        "actionKind": "REGULATE",
+        "title": "Диммеры и зональное освещение",
+        "description": "Включаем свет только там, где он нужен, и на нужной яркости",
+        "comfortCost": 0,
+        "costRub": 4000.0,
+        "paybackNote": "Окупается дольше 10 лет при тарифе 5 ₽/кВт·ч (средняя экономия 42.5 кВт·ч/год)",
+        "applianceCount": 2
+    },
+    {
+        "id": 17,
+        "code": "SA_FULL_LOAD",
+        "actionKind": "BEHAVIOR",
+        "title": "Загружать стиральную машину полностью",
+        "description": "Половина загрузки — тот же расход воды и энергии на вдвое меньше белья",
+        "comfortCost": 0,
+        "costRub": 0.0,
+        "paybackNote": "Затрат не требует — экономия 35.0 кВт·ч/год сразу",
+        "applianceCount": 1
+    },
+    {
+        "id": 19,
+        "code": "SA_CLOSE_WINDOWS",
+        "actionKind": "BEHAVIOR",
+        "title": "Закрывать окна и двери при отоплении",
+        "description": "Проветривать коротко и широко, а не держать створку приоткрытой часами",
+        "comfortCost": 0,
+        "costRub": 0.0,
+        "paybackNote": "Затрат не требует — экономия 150.0 кВт·ч/год сразу",
+        "applianceCount": 1
+    },
+    {
+        "id": 5,
+        "code": "SA_INVERTER_AC",
+        "actionKind": "REPLACE",
+        "title": "Заменить кондиционер на инверторный",
+        "description": "Плавная регулировка мощности вместо циклов «включил-выключил»",
+        "comfortCost": 0,
+        "costRub": 45000.0,
+        "paybackNote": "Окупается дольше 10 лет при тарифе 5 ₽/кВт·ч (средняя экономия 700.0 кВт·ч/год)",
+        "applianceCount": 1
+    },
+    {
+        "id": 1,
+        "code": "SA_LED_REPLACE",
+        "actionKind": "REPLACE",
+        "title": "Заменить лампы накаливания на светодиодные",
+        "description": "Светодиод при той же яркости потребляет в 7–8 раз меньше и служит до 15 лет",
+        "comfortCost": 0,
+        "costRub": 3500.0,
+        "paybackNote": "Окупается примерно за 110 мес. при тарифе 5 ₽/кВт·ч (средняя экономия 76.5 кВт·ч/год)",
+        "applianceCount": 2
+    },
+    {
+        "id": 2,
+        "code": "SA_FRIDGE_A",
+        "actionKind": "REPLACE",
+        "title": "Заменить старый холодильник на класс A++",
+        "description": "Современный компрессор и изоляция снижают расход примерно втрое",
+        "comfortCost": 0,
+        "costRub": 45000.0,
+        "paybackNote": "Окупается примерно за 120 мес. при тарифе 5 ₽/кВт·ч (средняя экономия 900.0 кВт·ч/год)",
+        "applianceCount": 1
+    },
+    {
+        "id": 3,
+        "code": "SA_WASHER_A",
+        "actionKind": "REPLACE",
+        "title": "Заменить стиральную машину на класс A",
+        "description": "Инверторный двигатель и точный контроль нагрева экономии до 40 %",
+        "comfortCost": 0,
+        "costRub": 35000.0,
+        "paybackNote": "Окупается дольше 10 лет при тарифе 5 ₽/кВт·ч (средняя экономия 260.0 кВт·ч/год)",
+        "applianceCount": 1
+    },
+    {
+        "id": 16,
+        "code": "SA_KETTLE_VOLUME",
+        "actionKind": "BEHAVIOR",
+        "title": "Кипятить ровно нужный объём воды",
+        "description": "Нагревать лишний литр — это лишние 0.1 кВт·ч каждый раз",
+        "comfortCost": 0,
+        "costRub": 0.0,
+        "paybackNote": "Затрат не требует — экономия 48.0 кВт·ч/год сразу",
+        "applianceCount": 2
+    },
+    {
+        "id": 10,
+        "code": "SA_FRIDGE_TEMP",
+        "actionKind": "REGULATE",
+        "title": "Настроить температуру холодильника",
+        "description": "Плюс 4 °C в холодильной камере и минус 18 °C в морозильной — оптимум",
+        "comfortCost": 0,
+        "costRub": 0.0,
+        "paybackNote": "Затрат не требует — экономия 58.8 кВт·ч/год сразу",
+        "applianceCount": 4
+    },
+    {
+        "id": 20,
+        "code": "SA_FRIDGE_PLACE",
+        "actionKind": "BEHAVIOR",
+        "title": "Не ставить холодильник у плиты и радиатора",
+        "description": "Каждый градус вокруг корпуса — дополнительная нагрузка на компрессор",
+        "comfortCost": 0,
+        "costRub": 0.0,
+        "paybackNote": "Затрат не требует — экономия 120.0 кВт·ч/год сразу",
+        "applianceCount": 1
+    },
+    {
+        "id": 9,
+        "code": "SA_AC_NIGHT_OFF",
+        "actionKind": "DISABLE",
+        "title": "Отключать кондиционер на ночь",
+        "description": "Ночью хватает проветривания, а таймер выключит прибор сам",
+        "comfortCost": 1,
+        "costRub": 0.0,
+        "paybackNote": "Затрат не требует — экономия 70.0 кВт·ч/год сразу",
+        "applianceCount": 2
+    },
+    {
+        "id": 8,
+        "code": "SA_UNUSED_OFF",
+        "actionKind": "DISABLE",
+        "title": "Отключать неиспользуемые приборы",
+        "description": "Второй телевизор, старый ПК и принтер часто включены «на всякий случай»",
+        "comfortCost": 0,
+        "costRub": 0.0,
+        "paybackNote": "Затрат не требует — экономия 41.7 кВт·ч/год сразу",
+        "applianceCount": 4
+    },
+    {
+        "id": 4,
+        "code": "SA_INDUCTION",
+        "actionKind": "REPLACE",
+        "title": "Перейти на индукционную плиту",
+        "description": "КПД около 90 % против 60 % у чугунных конфорок, нагрев только посуды",
+        "comfortCost": 0,
+        "costRub": 45000.0,
+        "paybackNote": "Окупается дольше 10 лет при тарифе 5 ₽/кВт·ч (средняя экономия 400.0 кВт·ч/год)",
+        "applianceCount": 1
+    },
+    {
+        "id": 6,
+        "code": "SA_STANDBY_OFF",
+        "actionKind": "DISABLE",
+        "title": "Полностью отключать технику от сети",
+        "description": "Через блок розеток с выключателем разрываем фантомное потребление",
+        "comfortCost": 1,
+        "costRub": 800.0,
+        "paybackNote": "Окупается примерно за 51 мес. при тарифе 5 ₽/кВт·ч (средняя экономия 37.5 кВт·ч/год)",
+        "applianceCount": 7
+    },
+    {
+        "id": 13,
+        "code": "SA_THERMOSTAT_PROG",
+        "actionKind": "REGULATE",
+        "title": "Поставить программируемый термостат",
+        "description": "Снижение температуры на 5 °C ночью и в рабочее время",
+        "comfortCost": 0,
+        "costRub": 6000.0,
+        "paybackNote": "Окупается примерно за 26 мес. при тарифе 5 ₽/кВт·ч (средняя экономия 550.0 кВт·ч/год)",
+        "applianceCount": 2
+    },
+    {
+        "id": 14,
+        "code": "SA_BOILER_TEMP",
+        "actionKind": "REGULATE",
+        "title": "Снизить температуру бойлера до 55 °C",
+        "description": "Меньше нагрев — меньше потери через стенки бака и меньше накипи",
+        "comfortCost": 1,
+        "costRub": 0.0,
+        "paybackNote": "Затрат не требует — экономия 185.0 кВт·ч/год сразу",
+        "applianceCount": 2
+    },
+    {
+        "id": 11,
+        "code": "SA_WASH_30",
+        "actionKind": "REGULATE",
+        "title": "Стирать при 30 °C вместо 60 °C",
+        "description": "Основная энергия уходит на нагрев воды, а не на вращение барабана",
+        "comfortCost": 1,
+        "costRub": 0.0,
+        "paybackNote": "Затрат не требует — экономия 115.0 кВт·ч/год сразу",
+        "applianceCount": 2
+    },
+    {
+        "id": 18,
+        "code": "SA_DRY_NATURAL",
+        "actionKind": "BEHAVIOR",
+        "title": "Сушить белье естественным способом",
+        "description": "Сушильная машина — один из самых энергоёмких приборов в доме",
+        "comfortCost": 1,
+        "costRub": 0.0,
+        "paybackNote": "Затрат не требует — экономия 550.0 кВт·ч/год сразу",
+        "applianceCount": 1
+    }
+]

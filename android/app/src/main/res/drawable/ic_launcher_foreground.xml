@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Иконка приложения: лампа со знаком энергосбережения. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- корпус лампы -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30c-9.4,0 -17,7.6 -17,17c0,6.4 3.5,11.9 8.7,14.8V68h16.6v-6.2C67.5,58.9 71,53.4 71,47C71,37.6 63.4,30 54,30z" />
+    <!-- цоколь -->
+    <path
+        android:fillColor="#C9F2E6"
+        android:pathData="M46,70h16v5H46zM48,77h12v4H48z" />
+    <!-- стрелка энергосбережения -->
+    <path
+        android:fillColor="#0E7C66"
+        android:pathData="M56,38l-8,12h6l-2,10l8,-13h-6z" />
+</vector>

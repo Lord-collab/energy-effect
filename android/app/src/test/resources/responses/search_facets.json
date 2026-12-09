@@ -1,0 +1,771 @@
+{
+    "categories": [
+        {
+            "id": 1,
+            "code": "LIGHTING",
+            "title": "Освещение",
+            "icon": "lightbulb",
+            "questionCount": 0
+        },
+        {
+            "id": 2,
+            "code": "APPLIANCES",
+            "title": "Бытовая техника",
+            "icon": "plug",
+            "questionCount": 0
+        },
+        {
+            "id": 3,
+            "code": "HEATING",
+            "title": "Отопление и утепление",
+            "icon": "house",
+            "questionCount": 0
+        },
+        {
+            "id": 4,
+            "code": "WATER",
+            "title": "Вода и водоснабжение",
+            "icon": "drop",
+            "questionCount": 0
+        },
+        {
+            "id": 5,
+            "code": "GRID",
+            "title": "Электросети и умный дом",
+            "icon": "bolt",
+            "questionCount": 0
+        },
+        {
+            "id": 6,
+            "code": "TARIFFS",
+            "title": "Тарифы, нормы и документы",
+            "icon": "receipt",
+            "questionCount": 0
+        },
+        {
+            "id": 7,
+            "code": "RENEWABLE",
+            "title": "Возобновляемая энергия",
+            "icon": "sun",
+            "questionCount": 0
+        },
+        {
+            "id": 8,
+            "code": "ECOLOGY",
+            "title": "Экология и углеродный след",
+            "icon": "leaf",
+            "questionCount": 0
+        },
+        {
+            "id": 9,
+            "code": "AUDIT",
+            "title": "Энергоаудит и измерения",
+            "icon": "gauge",
+            "questionCount": 0
+        }
+    ],
+    "topics": [
+        {
+            "id": 27,
+            "categoryId": 7,
+            "code": "WIND",
+            "title": "Ветроэнергетика"
+        },
+        {
+            "id": 1,
+            "categoryId": 1,
+            "code": "LAMP_TYPES",
+            "title": "Виды ламп"
+        },
+        {
+            "id": 18,
+            "categoryId": 4,
+            "code": "WATER_HEATER",
+            "title": "Водонагреватели"
+        },
+        {
+            "id": 16,
+            "categoryId": 4,
+            "code": "HOT_WATER",
+            "title": "Горячая вода"
+        },
+        {
+            "id": 4,
+            "categoryId": 1,
+            "code": "DAYLIGHT",
+            "title": "Естественное освещение"
+        },
+        {
+            "id": 31,
+            "categoryId": 9,
+            "code": "MEASUREMENTS",
+            "title": "Измерения"
+        },
+        {
+            "id": 24,
+            "categoryId": 6,
+            "code": "ENERGY_CLASSES",
+            "title": "Классы энергоэффективности"
+        },
+        {
+            "id": 2,
+            "categoryId": 1,
+            "code": "LUMENS_WATTS",
+            "title": "Люмены и ватты"
+        },
+        {
+            "id": 12,
+            "categoryId": 3,
+            "code": "WINDOWS",
+            "title": "Окна и двери"
+        },
+        {
+            "id": 14,
+            "categoryId": 3,
+            "code": "RADIATOR",
+            "title": "Отопительные приборы"
+        },
+        {
+            "id": 30,
+            "categoryId": 8,
+            "code": "WASTE",
+            "title": "Отходы и утилизация"
+        },
+        {
+            "id": 9,
+            "categoryId": 2,
+            "code": "DISHWASHER",
+            "title": "Посудомоечная машина"
+        },
+        {
+            "id": 15,
+            "categoryId": 3,
+            "code": "HEAT_LOSS",
+            "title": "Потери тепла"
+        },
+        {
+            "id": 22,
+            "categoryId": 5,
+            "code": "METERING",
+            "title": "Приборы учёта"
+        },
+        {
+            "id": 17,
+            "categoryId": 4,
+            "code": "LEAKS",
+            "title": "Протечки и расход"
+        },
+        {
+            "id": 10,
+            "categoryId": 2,
+            "code": "VACUUM",
+            "title": "Пылесос и мелкая техника"
+        },
+        {
+            "id": 32,
+            "categoryId": 9,
+            "code": "CALCULATION",
+            "title": "Расчёты"
+        },
+        {
+            "id": 7,
+            "categoryId": 2,
+            "code": "STANDBY",
+            "title": "Режим ожидания"
+        },
+        {
+            "id": 26,
+            "categoryId": 7,
+            "code": "SOLAR",
+            "title": "Солнечная энергия"
+        },
+        {
+            "id": 6,
+            "categoryId": 2,
+            "code": "WASHER",
+            "title": "Стиральная машина"
+        },
+        {
+            "id": 25,
+            "categoryId": 6,
+            "code": "PRICES",
+            "title": "Стоимость энергии"
+        },
+        {
+            "id": 19,
+            "categoryId": 5,
+            "code": "TARIFF_ZONES",
+            "title": "Тарифные зоны"
+        },
+        {
+            "id": 28,
+            "categoryId": 7,
+            "code": "HEAT_PUMP",
+            "title": "Тепловые насосы"
+        },
+        {
+            "id": 11,
+            "categoryId": 3,
+            "code": "INSULATION",
+            "title": "Теплоизоляция"
+        },
+        {
+            "id": 13,
+            "categoryId": 3,
+            "code": "THERMOSTAT",
+            "title": "Терморегуляция"
+        },
+        {
+            "id": 29,
+            "categoryId": 8,
+            "code": "CO2",
+            "title": "Углеродный след"
+        },
+        {
+            "id": 20,
+            "categoryId": 5,
+            "code": "SMART_HOME",
+            "title": "Умный дом"
+        },
+        {
+            "id": 3,
+            "categoryId": 1,
+            "code": "LIGHT_CONTROL",
+            "title": "Управление освещением"
+        },
+        {
+            "id": 23,
+            "categoryId": 6,
+            "code": "LAW_261",
+            "title": "ФЗ-261 об энергосбережении"
+        },
+        {
+            "id": 5,
+            "categoryId": 2,
+            "code": "FRIDGE",
+            "title": "Холодильник"
+        },
+        {
+            "id": 8,
+            "categoryId": 2,
+            "code": "KETTLE_STOVE",
+            "title": "Чайник и плита"
+        },
+        {
+            "id": 21,
+            "categoryId": 5,
+            "code": "LOAD",
+            "title": "Электрическая нагрузка"
+        },
+        {
+            "id": 33,
+            "categoryId": 9,
+            "code": "AUDIT_STEPS",
+            "title": "Этапы энергоаудита"
+        }
+    ],
+    "questionTypes": [
+        "ONE_CHOICE",
+        "MULTI_CHOICE",
+        "TRUE_FALSE",
+        "NUMERIC"
+    ],
+    "difficulties": [
+        {
+            "id": 1,
+            "levelNo": 1,
+            "title": "Новичок",
+            "basePoints": 10
+        },
+        {
+            "id": 2,
+            "levelNo": 2,
+            "title": "Любитель",
+            "basePoints": 15
+        },
+        {
+            "id": 3,
+            "levelNo": 3,
+            "title": "Знаток",
+            "basePoints": 20
+        },
+        {
+            "id": 4,
+            "levelNo": 4,
+            "title": "Эксперт",
+            "basePoints": 30
+        },
+        {
+            "id": 5,
+            "levelNo": 5,
+            "title": "Энергоаудитор",
+            "basePoints": 40
+        }
+    ],
+    "appliances": [
+        {
+            "id": 43,
+            "code": "RANGE_HOOD",
+            "title": "Кухонная вытяжка",
+            "categoryTitle": "Вентиляция и воздух"
+        },
+        {
+            "id": 44,
+            "code": "AIR_PURIFIER",
+            "title": "Очиститель воздуха",
+            "categoryTitle": "Вентиляция и воздух"
+        },
+        {
+            "id": 25,
+            "code": "AC_INVERTER",
+            "title": "Кондиционер инверторный",
+            "categoryTitle": "Климат и отопление"
+        },
+        {
+            "id": 26,
+            "code": "AC_OLD",
+            "title": "Кондиционер старый",
+            "categoryTitle": "Климат и отопление"
+        },
+        {
+            "id": 27,
+            "code": "HEATER_OIL",
+            "title": "Масляный радиатор 2 кВт",
+            "categoryTitle": "Климат и отопление"
+        },
+        {
+            "id": 28,
+            "code": "HEATER_FAN",
+            "title": "Тепловентилятор 2 кВт",
+            "categoryTitle": "Климат и отопление"
+        },
+        {
+            "id": 30,
+            "code": "HEAT_PUMP_AIR",
+            "title": "Тепловой насос воздух-воздух",
+            "categoryTitle": "Климат и отопление"
+        },
+        {
+            "id": 29,
+            "code": "FLOOR_HEATING_EL",
+            "title": "Электрический тёплый пол",
+            "categoryTitle": "Климат и отопление"
+        },
+        {
+            "id": 41,
+            "code": "WIFI_ROUTER",
+            "title": "Wi-Fi роутер",
+            "categoryTitle": "Компьютеры и сеть"
+        },
+        {
+            "id": 42,
+            "code": "PRINTER_LASER",
+            "title": "Лазерный принтер",
+            "categoryTitle": "Компьютеры и сеть"
+        },
+        {
+            "id": 40,
+            "code": "MONITOR_24",
+            "title": "Монитор 24 дюйма",
+            "categoryTitle": "Компьютеры и сеть"
+        },
+        {
+            "id": 39,
+            "code": "DESKTOP_PC",
+            "title": "Настольный компьютер",
+            "categoryTitle": "Компьютеры и сеть"
+        },
+        {
+            "id": 38,
+            "code": "LAPTOP",
+            "title": "Ноутбук 15 дюймов",
+            "categoryTitle": "Компьютеры и сеть"
+        },
+        {
+            "id": 33,
+            "code": "GAS_BOILER_PUMP",
+            "title": "Газовый котёл (насос и автоматика)",
+            "categoryTitle": "Нагрев воды"
+        },
+        {
+            "id": 31,
+            "code": "BOILER_80L",
+            "title": "Накопительный бойлер 80 л",
+            "categoryTitle": "Нагрев воды"
+        },
+        {
+            "id": 32,
+            "code": "WATER_HEATER_FLOW",
+            "title": "Проточный водонагреватель",
+            "categoryTitle": "Нагрев воды"
+        },
+        {
+            "id": 3,
+            "code": "LAMP_HALOGEN_42",
+            "title": "Галогенная лампа 42 Вт",
+            "categoryTitle": "Освещение"
+        },
+        {
+            "id": 4,
+            "code": "LAMP_CFL_15",
+            "title": "Компактная люминесцентная 15 Вт",
+            "categoryTitle": "Освещение"
+        },
+        {
+            "id": 2,
+            "code": "LAMP_INCAND_60",
+            "title": "Лампа накаливания 60 Вт",
+            "categoryTitle": "Освещение"
+        },
+        {
+            "id": 5,
+            "code": "CHANDELIER_LED",
+            "title": "Люстра светодиодная 35 Вт",
+            "categoryTitle": "Освещение"
+        },
+        {
+            "id": 6,
+            "code": "DESK_LAMP_LED",
+            "title": "Настольная лампа светодиодная",
+            "categoryTitle": "Освещение"
+        },
+        {
+            "id": 7,
+            "code": "NIGHT_LED_1",
+            "title": "Ночник светодиодный 1 Вт",
+            "categoryTitle": "Освещение"
+        },
+        {
+            "id": 1,
+            "code": "LAMP_LED_9",
+            "title": "Светодиодная лампа 9 Вт",
+            "categoryTitle": "Освещение"
+        },
+        {
+            "id": 8,
+            "code": "LED_STRIP_14",
+            "title": "Светодиодная лента 14 Вт",
+            "categoryTitle": "Освещение"
+        },
+        {
+            "id": 21,
+            "code": "OVEN_ELECTRIC",
+            "title": "Духовой шкаф электрический",
+            "categoryTitle": "Приготовление пищи"
+        },
+        {
+            "id": 20,
+            "code": "STOVE_INDUCTION",
+            "title": "Индукционная плита",
+            "categoryTitle": "Приготовление пищи"
+        },
+        {
+            "id": 18,
+            "code": "MICROWAVE",
+            "title": "Микроволновая печь",
+            "categoryTitle": "Приготовление пищи"
+        },
+        {
+            "id": 22,
+            "code": "MULTICOOKER",
+            "title": "Мультиварка",
+            "categoryTitle": "Приготовление пищи"
+        },
+        {
+            "id": 24,
+            "code": "DISHWASHER_A",
+            "title": "Посудомоечная машина класса A",
+            "categoryTitle": "Приготовление пищи"
+        },
+        {
+            "id": 17,
+            "code": "THERMOPOT",
+            "title": "Термопот 4 л",
+            "categoryTitle": "Приготовление пищи"
+        },
+        {
+            "id": 23,
+            "code": "TOASTER",
+            "title": "Тостер",
+            "categoryTitle": "Приготовление пищи"
+        },
+        {
+            "id": 19,
+            "code": "STOVE_ELECTRIC",
+            "title": "Электроплита с чугунными конфорками",
+            "categoryTitle": "Приготовление пищи"
+        },
+        {
+            "id": 16,
+            "code": "KETTLE_ELECTRIC",
+            "title": "Электрочайник 1.8 л",
+            "categoryTitle": "Приготовление пищи"
+        },
+        {
+            "id": 45,
+            "code": "VACUUM",
+            "title": "Пылесос",
+            "categoryTitle": "Прочее"
+        },
+        {
+            "id": 13,
+            "code": "WASHER_A",
+            "title": "Стиральная машина класса A",
+            "categoryTitle": "Стирка и сушка"
+        },
+        {
+            "id": 14,
+            "code": "WASHER_OLD",
+            "title": "Стиральная машина старая",
+            "categoryTitle": "Стирка и сушка"
+        },
+        {
+            "id": 15,
+            "code": "DRYER_HEAT_PUMP",
+            "title": "Сушильная машина с тепловым насосом",
+            "categoryTitle": "Стирка и сушка"
+        },
+        {
+            "id": 37,
+            "code": "GAME_CONSOLE",
+            "title": "Игровая консоль",
+            "categoryTitle": "Телевизоры и аудио"
+        },
+        {
+            "id": 36,
+            "code": "TV_LED_32",
+            "title": "Телевизор LED 32 дюйма",
+            "categoryTitle": "Телевизоры и аудио"
+        },
+        {
+            "id": 34,
+            "code": "TV_LED_55",
+            "title": "Телевизор LED 55 дюймов",
+            "categoryTitle": "Телевизоры и аудио"
+        },
+        {
+            "id": 35,
+            "code": "TV_CRT_OLD",
+            "title": "Телевизор ЭЛТ 21 дюйм",
+            "categoryTitle": "Телевизоры и аудио"
+        },
+        {
+            "id": 11,
+            "code": "FREEZER_A_PLUS",
+            "title": "Морозильная камера класса A+",
+            "categoryTitle": "Холодильники и морозильники"
+        },
+        {
+            "id": 12,
+            "code": "FRIDGE_SBS",
+            "title": "Холодильник Side-by-Side",
+            "categoryTitle": "Холодильники и морозильники"
+        },
+        {
+            "id": 9,
+            "code": "FRIDGE_A_PLUS",
+            "title": "Холодильник класса A++ (200 л)",
+            "categoryTitle": "Холодильники и морозильники"
+        },
+        {
+            "id": 10,
+            "code": "FRIDGE_OLD",
+            "title": "Холодильник старый (240 л)",
+            "categoryTitle": "Холодильники и морозильники"
+        }
+    ],
+    "actions": [
+        {
+            "id": 7,
+            "code": "SA_LIGHT_OFF",
+            "title": "Выключать свет, выходя из комнаты",
+            "actionKind": "DISABLE"
+        },
+        {
+            "id": 12,
+            "code": "SA_AC_25",
+            "title": "Держать кондиционер на 25 °C",
+            "actionKind": "REGULATE"
+        },
+        {
+            "id": 15,
+            "code": "SA_DIMMER_ZONES",
+            "title": "Диммеры и зональное освещение",
+            "actionKind": "REGULATE"
+        },
+        {
+            "id": 17,
+            "code": "SA_FULL_LOAD",
+            "title": "Загружать стиральную машину полностью",
+            "actionKind": "BEHAVIOR"
+        },
+        {
+            "id": 19,
+            "code": "SA_CLOSE_WINDOWS",
+            "title": "Закрывать окна и двери при отоплении",
+            "actionKind": "BEHAVIOR"
+        },
+        {
+            "id": 5,
+            "code": "SA_INVERTER_AC",
+            "title": "Заменить кондиционер на инверторный",
+            "actionKind": "REPLACE"
+        },
+        {
+            "id": 1,
+            "code": "SA_LED_REPLACE",
+            "title": "Заменить лампы накаливания на светодиодные",
+            "actionKind": "REPLACE"
+        },
+        {
+            "id": 2,
+            "code": "SA_FRIDGE_A",
+            "title": "Заменить старый холодильник на класс A++",
+            "actionKind": "REPLACE"
+        },
+        {
+            "id": 3,
+            "code": "SA_WASHER_A",
+            "title": "Заменить стиральную машину на класс A",
+            "actionKind": "REPLACE"
+        },
+        {
+            "id": 16,
+            "code": "SA_KETTLE_VOLUME",
+            "title": "Кипятить ровно нужный объём воды",
+            "actionKind": "BEHAVIOR"
+        },
+        {
+            "id": 10,
+            "code": "SA_FRIDGE_TEMP",
+            "title": "Настроить температуру холодильника",
+            "actionKind": "REGULATE"
+        },
+        {
+            "id": 20,
+            "code": "SA_FRIDGE_PLACE",
+            "title": "Не ставить холодильник у плиты и радиатора",
+            "actionKind": "BEHAVIOR"
+        },
+        {
+            "id": 9,
+            "code": "SA_AC_NIGHT_OFF",
+            "title": "Отключать кондиционер на ночь",
+            "actionKind": "DISABLE"
+        },
+        {
+            "id": 8,
+            "code": "SA_UNUSED_OFF",
+            "title": "Отключать неиспользуемые приборы",
+            "actionKind": "DISABLE"
+        },
+        {
+            "id": 4,
+            "code": "SA_INDUCTION",
+            "title": "Перейти на индукционную плиту",
+            "actionKind": "REPLACE"
+        },
+        {
+            "id": 6,
+            "code": "SA_STANDBY_OFF",
+            "title": "Полностью отключать технику от сети",
+            "actionKind": "DISABLE"
+        },
+        {
+            "id": 13,
+            "code": "SA_THERMOSTAT_PROG",
+            "title": "Поставить программируемый термостат",
+            "actionKind": "REGULATE"
+        },
+        {
+            "id": 14,
+            "code": "SA_BOILER_TEMP",
+            "title": "Снизить температуру бойлера до 55 °C",
+            "actionKind": "REGULATE"
+        },
+        {
+            "id": 11,
+            "code": "SA_WASH_30",
+            "title": "Стирать при 30 °C вместо 60 °C",
+            "actionKind": "REGULATE"
+        },
+        {
+            "id": 18,
+            "code": "SA_DRY_NATURAL",
+            "title": "Сушить белье естественным способом",
+            "actionKind": "BEHAVIOR"
+        }
+    ],
+    "tags": [
+        {
+            "id": 1,
+            "code": "BASIC",
+            "title": "Базовый уровень"
+        },
+        {
+            "id": 7,
+            "code": "PRACTICE",
+            "title": "Бытовая практика"
+        },
+        {
+            "id": 11,
+            "code": "HOME",
+            "title": "Домашнее хозяйство"
+        },
+        {
+            "id": 13,
+            "code": "WINTER",
+            "title": "Зимний сезон"
+        },
+        {
+            "id": 3,
+            "code": "LEGAL",
+            "title": "Нормативный документ"
+        },
+        {
+            "id": 12,
+            "code": "OFFICE",
+            "title": "Офис и рабочее место"
+        },
+        {
+            "id": 5,
+            "code": "MONEY",
+            "title": "Про деньги"
+        },
+        {
+            "id": 15,
+            "code": "ADVANCED",
+            "title": "Продвинутый уровень"
+        },
+        {
+            "id": 6,
+            "code": "MYTH",
+            "title": "Разрушаем мифы"
+        },
+        {
+            "id": 10,
+            "code": "TECH",
+            "title": "Технические детали"
+        },
+        {
+            "id": 2,
+            "code": "CALC",
+            "title": "Требует расчёта"
+        },
+        {
+            "id": 8,
+            "code": "PHYSICS",
+            "title": "Физика процесса"
+        },
+        {
+            "id": 9,
+            "code": "ECO",
+            "title": "Экология"
+        },
+        {
+            "id": 4,
+            "code": "SAFETY",
+            "title": "Электробезопасность"
+        }
+    ]
+}

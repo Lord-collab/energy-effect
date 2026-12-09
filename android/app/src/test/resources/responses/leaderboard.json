@@ -1,0 +1,80 @@
+[
+    {
+        "rank": 1,
+        "playerId": 2,
+        "username": "anna",
+        "displayName": "Анна Свет",
+        "levelNo": 4,
+        "xp": 1525,
+        "coins": 348,
+        "correctAnswers": 41,
+        "totalAnswers": 45,
+        "sessionsFinished": 9,
+        "kwhSaved": 0.0
+    },
+    {
+        "rank": 2,
+        "playerId": 4,
+        "username": "olga",
+        "displayName": "Ольга Аудитор",
+        "levelNo": 4,
+        "xp": 1445,
+        "coins": 320,
+        "correctAnswers": 37,
+        "totalAnswers": 45,
+        "sessionsFinished": 9,
+        "kwhSaved": 19.4
+    },
+    {
+        "rank": 3,
+        "playerId": 1,
+        "username": "demo",
+        "displayName": "Пётр Экономный",
+        "levelNo": 4,
+        "xp": 1121,
+        "coins": 175,
+        "correctAnswers": 56,
+        "totalAnswers": 84,
+        "sessionsFinished": 12,
+        "kwhSaved": 1.871
+    },
+    {
+        "rank": 4,
+        "playerId": 3,
+        "username": "ivan",
+        "displayName": "Иван Начинающий",
+        "levelNo": 3,
+        "xp": 455,
+        "coins": 70,
+        "correctAnswers": 22,
+        "totalAnswers": 45,
+        "sessionsFinished": 9,
+        "kwhSaved": 0.0
+    },
+    {
+        "rank": 5,
+        "playerId": 5,
+        "username": "teacher",
+        "displayName": "Преподаватель И. В.",
+        "levelNo": 1,
+        "xp": 0,
+        "coins": 0,
+        "correctAnswers": 0,
+        "totalAnswers": 0,
+        "sessionsFinished": 0,
+        "kwhSaved": 0.0
+    },
+    {
+        "rank": 5,
+        "playerId": 6,
+        "username": "admin",
+        "displayName": "Администратор игры",
+        "levelNo": 1,
+        "xp": 0,
+        "coins": 0,
+        "correctAnswers": 0,
+        "totalAnswers": 0,
+        "sessionsFinished": 0,
+        "kwhSaved": 0.0
+    }
+]

@@ -1,0 +1,18 @@
+{
+    "playerId": 1,
+    "username": "demo",
+    "displayName": "Пётр Экономный",
+    "xp": 1121,
+    "coins": 175,
+    "levelNo": 4,
+    "totalAnswers": 84,
+    "correctAnswers": 56,
+    "accuracyPct": 66.67,
+    "finishedSessions": 12,
+    "bestScore": 56,
+    "kwhSaved": 1.871,
+    "achievementsUnlocked": 4,
+    "questionsInReview": 46,
+    "questionsInProgress": 61,
+    "avgResponseMs": 11010
+}

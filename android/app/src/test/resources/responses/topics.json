@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "categoryId": 1,
+        "code": "LAMP_TYPES",
+        "title": "Виды ламп"
+    },
+    {
+        "id": 4,
+        "categoryId": 1,
+        "code": "DAYLIGHT",
+        "title": "Естественное освещение"
+    },
+    {
+        "id": 2,
+        "categoryId": 1,
+        "code": "LUMENS_WATTS",
+        "title": "Люмены и ватты"
+    },
+    {
+        "id": 3,
+        "categoryId": 1,
+        "code": "LIGHT_CONTROL",
+        "title": "Управление освещением"
+    }
+]

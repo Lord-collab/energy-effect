@@ -1,0 +1,212 @@
+[
+    {
+        "id": 1,
+        "topicId": 1,
+        "topicTitle": "Виды ламп",
+        "categoryTitle": "Освещение",
+        "difficultyId": 1,
+        "difficultyLevel": 1,
+        "questionType": "ONE_CHOICE",
+        "questionText": "Какая лампа даёт больше всего света на один потреблённый ватт?",
+        "explanation": "Светодиодная лампа даёт около 100 лм/Вт, лампа накаливания — около 12 лм/Вт, галогенная — около 20 лм/Вт.",
+        "sourceRef": "СП 52.13330.2016",
+        "numericAnswer": null,
+        "numericTolerance": null,
+        "isPublished": true,
+        "tagCodes": "BASIC,PRACTICE,TECH",
+        "options": [
+            {
+                "id": 1,
+                "position": 1,
+                "optionText": "Лампа накаливания",
+                "isCorrect": false
+            },
+            {
+                "id": 2,
+                "position": 2,
+                "optionText": "Галогенная лампа",
+                "isCorrect": false
+            },
+            {
+                "id": 3,
+                "position": 3,
+                "optionText": "Компактная люминесцентная лампа",
+                "isCorrect": false
+            },
+            {
+                "id": 4,
+                "position": 4,
+                "optionText": "Светодиодная лампа",
+                "isCorrect": true
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "topicId": 1,
+        "topicTitle": "Виды ламп",
+        "categoryTitle": "Освещение",
+        "difficultyId": 1,
+        "difficultyLevel": 1,
+        "questionType": "ONE_CHOICE",
+        "questionText": "Примерно какой световой поток создаёт лампа накаливания мощностью 60 Вт?",
+        "explanation": "Классическая лампа накаливания 60 Вт даёт около 700 лм — по этому значению подбирают светодиодный аналог.",
+        "sourceRef": "ГОСТ Р 55702-2013",
+        "numericAnswer": null,
+        "numericTolerance": null,
+        "isPublished": true,
+        "tagCodes": "PHYSICS,TECH",
+        "options": [
+            {
+                "id": 5,
+                "position": 1,
+                "optionText": "Около 150 лм",
+                "isCorrect": false
+            },
+            {
+                "id": 6,
+                "position": 2,
+                "optionText": "Около 700 лм",
+                "isCorrect": true
+            },
+            {
+                "id": 7,
+                "position": 3,
+                "optionText": "Около 2000 лм",
+                "isCorrect": false
+            },
+            {
+                "id": 8,
+                "position": 4,
+                "optionText": "Около 20 лм",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "topicId": 1,
+        "topicTitle": "Виды ламп",
+        "categoryTitle": "Освещение",
+        "difficultyId": 2,
+        "difficultyLevel": 2,
+        "questionType": "ONE_CHOICE",
+        "questionText": "Во сколько раз светодиодная лампа 9 Вт экономичнее лампы накаливания 60 Вт при схожей яркости?",
+        "explanation": "60 / 9 ≈ 6.7, то есть примерно в 7 раз. Поэтому замена ламп окупается быстрее любого другого мероприятия.",
+        "sourceRef": "Практика энергоаудита",
+        "numericAnswer": null,
+        "numericTolerance": null,
+        "isPublished": true,
+        "tagCodes": "CALC,MONEY",
+        "options": [
+            {
+                "id": 9,
+                "position": 1,
+                "optionText": "Примерно в 2 раза",
+                "isCorrect": false
+            },
+            {
+                "id": 10,
+                "position": 2,
+                "optionText": "Примерно в 4 раза",
+                "isCorrect": false
+            },
+            {
+                "id": 11,
+                "position": 3,
+                "optionText": "Примерно в 7 раз",
+                "isCorrect": true
+            },
+            {
+                "id": 12,
+                "position": 4,
+                "optionText": "Примерно в 12 раз",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "topicId": 2,
+        "topicTitle": "Люмены и ватты",
+        "categoryTitle": "Освещение",
+        "difficultyId": 2,
+        "difficultyLevel": 2,
+        "questionType": "ONE_CHOICE",
+        "questionText": "Какой параметр на упаковке лампы показывает её яркость?",
+        "explanation": "Яркость определяется световым потоком в люменах. Ватты показывают только потребляемую мощность.",
+        "sourceRef": "ГОСТ Р 55702-2013",
+        "numericAnswer": null,
+        "numericTolerance": null,
+        "isPublished": true,
+        "tagCodes": "BASIC,TECH",
+        "options": [
+            {
+                "id": 13,
+                "position": 1,
+                "optionText": "Мощность в ваттах",
+                "isCorrect": false
+            },
+            {
+                "id": 14,
+                "position": 2,
+                "optionText": "Световой поток в люменах",
+                "isCorrect": true
+            },
+            {
+                "id": 15,
+                "position": 3,
+                "optionText": "Цоколь",
+                "isCorrect": false
+            },
+            {
+                "id": 16,
+                "position": 4,
+                "optionText": "Напряжение",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "topicId": 2,
+        "topicTitle": "Люмены и ватты",
+        "categoryTitle": "Освещение",
+        "difficultyId": 2,
+        "difficultyLevel": 2,
+        "questionType": "ONE_CHOICE",
+        "questionText": "Светодиодная лампа какой мощности сопоставима по свету с лампой накаливания 60 Вт?",
+        "explanation": "Светодиодной лампе достаточно 7–10 Вт, чтобы заменить накаливание 60 Вт.",
+        "sourceRef": "Практика",
+        "numericAnswer": null,
+        "numericTolerance": null,
+        "isPublished": true,
+        "tagCodes": "HOME,PRACTICE",
+        "options": [
+            {
+                "id": 17,
+                "position": 1,
+                "optionText": "3 Вт",
+                "isCorrect": false
+            },
+            {
+                "id": 18,
+                "position": 2,
+                "optionText": "9 Вт",
+                "isCorrect": true
+            },
+            {
+                "id": 19,
+                "position": 3,
+                "optionText": "25 Вт",
+                "isCorrect": false
+            },
+            {
+                "id": 20,
+                "position": 4,
+                "optionText": "40 Вт",
+                "isCorrect": false
+            }
+        ]
+    }
+]

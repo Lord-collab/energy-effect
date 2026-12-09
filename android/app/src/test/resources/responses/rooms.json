@@ -1,0 +1,101 @@
+[
+    {
+        "id": 1,
+        "code": "ROOM_HALLWAY",
+        "title": "Прихожая",
+        "description": "Простейший уровень: разберитесь с освещением и режимом ожидания.",
+        "levelNo": 1,
+        "roomTypeTitle": "Прихожая и коридор",
+        "budgetRub": 3500.0,
+        "targetSavingPct": 55.0,
+        "applianceCount": 3
+    },
+    {
+        "id": 2,
+        "code": "ROOM_KIDS",
+        "title": "Детская комната",
+        "description": "Ночник, настольная лампа и игровая консоль, которая «спит» вхолостую.",
+        "levelNo": 2,
+        "roomTypeTitle": "Детская комната",
+        "budgetRub": 6500.0,
+        "targetSavingPct": 55.0,
+        "applianceCount": 5
+    },
+    {
+        "id": 3,
+        "code": "ROOM_BEDROOM",
+        "title": "Спальня",
+        "description": "Телевизор, кондиционер и освещение: ищем, что работает без пользы.",
+        "levelNo": 3,
+        "roomTypeTitle": "Спальня",
+        "budgetRub": 48500.0,
+        "targetSavingPct": 35.4,
+        "applianceCount": 4
+    },
+    {
+        "id": 4,
+        "code": "ROOM_KITCHEN",
+        "title": "Кухня",
+        "description": "Самый энергоёмкий уровень: плита, холодильник, чайник и посудомоечная машина.",
+        "levelNo": 4,
+        "roomTypeTitle": "Кухня",
+        "budgetRub": 81000.0,
+        "targetSavingPct": 27.4,
+        "applianceCount": 7
+    },
+    {
+        "id": 5,
+        "code": "ROOM_BATHROOM",
+        "title": "Ванная комната",
+        "description": "Нагрев воды и проточный водонагреватель — здесь решает температура.",
+        "levelNo": 5,
+        "roomTypeTitle": "Ванная комната",
+        "budgetRub": 6500.0,
+        "targetSavingPct": 20.2,
+        "applianceCount": 3
+    },
+    {
+        "id": 6,
+        "code": "ROOM_LIVING",
+        "title": "Гостиная",
+        "description": "Люстра, телевизор, аудиосистема: переходим на светодиоды и зонирование.",
+        "levelNo": 6,
+        "roomTypeTitle": "Гостиная",
+        "budgetRub": 1000.0,
+        "targetSavingPct": 24.7,
+        "applianceCount": 5
+    },
+    {
+        "id": 7,
+        "code": "ROOM_OFFICE",
+        "title": "Кабинет",
+        "description": "Компьютер, мониторы и принтер, который греет воздух в режиме ожидания.",
+        "levelNo": 7,
+        "roomTypeTitle": "Кабинет",
+        "budgetRub": 1500.0,
+        "targetSavingPct": 17.5,
+        "applianceCount": 6
+    },
+    {
+        "id": 8,
+        "code": "ROOM_UTILITY",
+        "title": "Постирочная",
+        "description": "Стирка и сушка — самые «прожорливые» бытовые процессы.",
+        "levelNo": 8,
+        "roomTypeTitle": "Постирочная и кладовая",
+        "budgetRub": 1000.0,
+        "targetSavingPct": 55.0,
+        "applianceCount": 3
+    },
+    {
+        "id": 9,
+        "code": "ROOM_WHOLE_HOUSE",
+        "title": "Весь дом",
+        "description": "Финальный уровень: отопление, тепловой насос и баланс всего дома.",
+        "levelNo": 9,
+        "roomTypeTitle": "Гостиная",
+        "budgetRub": 21000.0,
+        "targetSavingPct": 20.9,
+        "applianceCount": 12
+    }
+]

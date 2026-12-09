@@ -1,0 +1,85 @@
+{
+    "notifications": [
+        {
+            "id": 30,
+            "kind": "LEVEL_UP",
+            "title": "Новый уровень: 4",
+            "body": "Поздравляем! Вы достигли 4 уровня. Всего накоплено 981 XP.",
+            "relatedId": 4,
+            "isRead": false,
+            "createdAt": "2026-10-22 00:29:07",
+            "ageDays": 0
+        },
+        {
+            "id": 29,
+            "kind": "ACHIEVEMENT",
+            "title": "Достижение открыто: Постоянный игрок",
+            "body": "Завершить 10 викторин",
+            "relatedId": 7,
+            "isRead": false,
+            "createdAt": "2026-10-22 00:29:07",
+            "ageDays": 0
+        },
+        {
+            "id": 28,
+            "kind": "REVIEW_DUE",
+            "title": "Пора повторить материал",
+            "body": "Вам доступно к повторению вопросов: 11. Повторение закрепит тему по алгоритму SM-2.",
+            "relatedId": 11,
+            "isRead": false,
+            "createdAt": "2026-10-22 00:22:20",
+            "ageDays": 0
+        },
+        {
+            "id": 5,
+            "kind": "LEVEL_UP",
+            "title": "Новый уровень: 3",
+            "body": "Поздравляем! Вы достигли 3 уровня. Всего накоплено 405 XP.",
+            "relatedId": 3,
+            "isRead": false,
+            "createdAt": "2026-10-22 00:22:02",
+            "ageDays": 0
+        },
+        {
+            "id": 4,
+            "kind": "ACHIEVEMENT",
+            "title": "Достижение открыто: Десятка",
+            "body": "Дать 10 верных ответов",
+            "relatedId": 2,
+            "isRead": false,
+            "createdAt": "2026-10-22 00:22:02",
+            "ageDays": 0
+        },
+        {
+            "id": 3,
+            "kind": "LEVEL_UP",
+            "title": "Новый уровень: 2",
+            "body": "Поздравляем! Вы достигли 2 уровня. Всего накоплено 120 XP.",
+            "relatedId": 2,
+            "isRead": false,
+            "createdAt": "2026-10-22 00:22:02",
+            "ageDays": 0
+        },
+        {
+            "id": 2,
+            "kind": "ACHIEVEMENT",
+            "title": "Достижение открыто: Сессия закрыта",
+            "body": "Завершить первую викторину",
+            "relatedId": 6,
+            "isRead": false,
+            "createdAt": "2026-10-22 00:22:02",
+            "ageDays": 0
+        },
+        {
+            "id": 1,
+            "kind": "ACHIEVEMENT",
+            "title": "Достижение открыто: Первые шаги",
+            "body": "Ответить верно на первый вопрос",
+            "relatedId": 1,
+            "isRead": false,
+            "createdAt": "2026-10-22 00:22:02",
+            "ageDays": 0
+        }
+    ],
+    "unreadCount": 8
+}

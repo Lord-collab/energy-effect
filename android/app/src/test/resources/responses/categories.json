@@ -1,0 +1,65 @@
+[
+    {
+        "id": 1,
+        "code": "LIGHTING",
+        "title": "Освещение",
+        "icon": "lightbulb",
+        "questionCount": 25
+    },
+    {
+        "id": 2,
+        "code": "APPLIANCES",
+        "title": "Бытовая техника",
+        "icon": "plug",
+        "questionCount": 30
+    },
+    {
+        "id": 3,
+        "code": "HEATING",
+        "title": "Отопление и утепление",
+        "icon": "house",
+        "questionCount": 25
+    },
+    {
+        "id": 4,
+        "code": "WATER",
+        "title": "Вода и водоснабжение",
+        "icon": "drop",
+        "questionCount": 15
+    },
+    {
+        "id": 5,
+        "code": "GRID",
+        "title": "Электросети и умный дом",
+        "icon": "bolt",
+        "questionCount": 20
+    },
+    {
+        "id": 6,
+        "code": "TARIFFS",
+        "title": "Тарифы, нормы и документы",
+        "icon": "receipt",
+        "questionCount": 15
+    },
+    {
+        "id": 7,
+        "code": "RENEWABLE",
+        "title": "Возобновляемая энергия",
+        "icon": "sun",
+        "questionCount": 15
+    },
+    {
+        "id": 8,
+        "code": "ECOLOGY",
+        "title": "Экология и углеродный след",
+        "icon": "leaf",
+        "questionCount": 15
+    },
+    {
+        "id": 9,
+        "code": "AUDIT",
+        "title": "Энергоаудит и измерения",
+        "icon": "gauge",
+        "questionCount": 20
+    }
+]

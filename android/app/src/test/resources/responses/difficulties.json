@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "levelNo": 1,
+        "title": "Новичок",
+        "basePoints": 10
+    },
+    {
+        "id": 2,
+        "levelNo": 2,
+        "title": "Любитель",
+        "basePoints": 15
+    },
+    {
+        "id": 3,
+        "levelNo": 3,
+        "title": "Знаток",
+        "basePoints": 20
+    },
+    {
+        "id": 4,
+        "levelNo": 4,
+        "title": "Эксперт",
+        "basePoints": 30
+    },
+    {
+        "id": 5,
+        "levelNo": 5,
+        "title": "Энергоаудитор",
+        "basePoints": 40
+    }
+]

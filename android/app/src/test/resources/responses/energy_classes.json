@@ -1,0 +1,102 @@
+[
+    {
+        "id": 1,
+        "code": "A+++",
+        "ordinal": 1,
+        "title": "A+++",
+        "description": "Потребление не более 22 % от эталонного",
+        "colorHex": "#1B7F3B",
+        "refRatio": 0.22,
+        "applianceCount": 2
+    },
+    {
+        "id": 2,
+        "code": "A++",
+        "ordinal": 2,
+        "title": "A++",
+        "description": "Потребление 22–33 % от эталонного",
+        "colorHex": "#3E9B47",
+        "refRatio": 0.33,
+        "applianceCount": 7
+    },
+    {
+        "id": 3,
+        "code": "A+",
+        "ordinal": 3,
+        "title": "A+",
+        "description": "Потребление 33–42 % от эталонного",
+        "colorHex": "#5FB04E",
+        "refRatio": 0.42,
+        "applianceCount": 7
+    },
+    {
+        "id": 4,
+        "code": "A",
+        "ordinal": 4,
+        "title": "A",
+        "description": "Потребление 42–55 % от эталонного",
+        "colorHex": "#8CBE52",
+        "refRatio": 0.55,
+        "applianceCount": 5
+    },
+    {
+        "id": 5,
+        "code": "B",
+        "ordinal": 5,
+        "title": "B",
+        "description": "Потребление 55–75 % от эталонного",
+        "colorHex": "#C3C94F",
+        "refRatio": 0.75,
+        "applianceCount": 3
+    },
+    {
+        "id": 6,
+        "code": "C",
+        "ordinal": 6,
+        "title": "C",
+        "description": "Потребление 75–95 % от эталонного",
+        "colorHex": "#E3C44E",
+        "refRatio": 0.95,
+        "applianceCount": 6
+    },
+    {
+        "id": 7,
+        "code": "D",
+        "ordinal": 7,
+        "title": "D",
+        "description": "Потребление 95–110 % от эталонного",
+        "colorHex": "#EBA84B",
+        "refRatio": 1.1,
+        "applianceCount": 6
+    },
+    {
+        "id": 8,
+        "code": "E",
+        "ordinal": 8,
+        "title": "E",
+        "description": "Потребление 110–130 % от эталонного",
+        "colorHex": "#E68B41",
+        "refRatio": 1.3,
+        "applianceCount": 2
+    },
+    {
+        "id": 9,
+        "code": "F",
+        "ordinal": 9,
+        "title": "F",
+        "description": "Потребление 130–160 % от эталонного",
+        "colorHex": "#DE6537",
+        "refRatio": 1.6,
+        "applianceCount": 4
+    },
+    {
+        "id": 10,
+        "code": "G",
+        "ordinal": 10,
+        "title": "G",
+        "description": "Потребление более 160 % от эталонного",
+        "colorHex": "#CD3B32",
+        "refRatio": 2.0,
+        "applianceCount": 3
+    }
+]

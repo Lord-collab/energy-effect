@@ -1,0 +1,92 @@
+[
+    {
+        "topicCategoryId": 4,
+        "categoryCode": "WATER",
+        "categoryTitle": "Вода и водоснабжение",
+        "answersTotal": 9,
+        "answersCorrect": 8,
+        "masteryPct": 88.89,
+        "categoryRank": 1,
+        "masteryGrade": "хорошо"
+    },
+    {
+        "topicCategoryId": 5,
+        "categoryCode": "GRID",
+        "categoryTitle": "Электросети и умный дом",
+        "answersTotal": 9,
+        "answersCorrect": 8,
+        "masteryPct": 88.89,
+        "categoryRank": 2,
+        "masteryGrade": "хорошо"
+    },
+    {
+        "topicCategoryId": 9,
+        "categoryCode": "AUDIT",
+        "categoryTitle": "Энергоаудит и измерения",
+        "answersTotal": 9,
+        "answersCorrect": 8,
+        "masteryPct": 88.89,
+        "categoryRank": 3,
+        "masteryGrade": "хорошо"
+    },
+    {
+        "topicCategoryId": 8,
+        "categoryCode": "ECOLOGY",
+        "categoryTitle": "Экология и углеродный след",
+        "answersTotal": 9,
+        "answersCorrect": 7,
+        "masteryPct": 77.78,
+        "categoryRank": 4,
+        "masteryGrade": "хорошо"
+    },
+    {
+        "topicCategoryId": 3,
+        "categoryCode": "HEATING",
+        "categoryTitle": "Отопление и утепление",
+        "answersTotal": 8,
+        "answersCorrect": 6,
+        "masteryPct": 75.0,
+        "categoryRank": 5,
+        "masteryGrade": "хорошо"
+    },
+    {
+        "topicCategoryId": 6,
+        "categoryCode": "TARIFFS",
+        "categoryTitle": "Тарифы, нормы и документы",
+        "answersTotal": 9,
+        "answersCorrect": 6,
+        "masteryPct": 66.67,
+        "categoryRank": 6,
+        "masteryGrade": "средне"
+    },
+    {
+        "topicCategoryId": 7,
+        "categoryCode": "RENEWABLE",
+        "categoryTitle": "Возобновляемая энергия",
+        "answersTotal": 8,
+        "answersCorrect": 4,
+        "masteryPct": 50.0,
+        "categoryRank": 7,
+        "masteryGrade": "средне"
+    },
+    {
+        "topicCategoryId": 1,
+        "categoryCode": "LIGHTING",
+        "categoryTitle": "Освещение",
+        "answersTotal": 11,
+        "answersCorrect": 5,
+        "masteryPct": 45.45,
+        "categoryRank": 8,
+        "masteryGrade": "слабо"
+    },
+    {
+        "topicCategoryId": 2,
+        "categoryCode": "APPLIANCES",
+        "categoryTitle": "Бытовая техника",
+        "answersTotal": 12,
+        "answersCorrect": 4,
+        "masteryPct": 33.33,
+        "categoryRank": 9,
+        "masteryGrade": "слабо"
+    }
+]

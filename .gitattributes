@@ -1,0 +1,16 @@
+# Нормализация переводов строк: в репозитории — LF.
+# Это важно для SQL-скриптов и Gradle-обёртки, которые на Windows
+# ломаются при CRLF.
+* text=auto eol=lf
+
+# Скрипты PowerShell и bat для Windows всё же удобнее с CRLF.
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Бинарные файлы — без преобразования.
+*.png binary
+*.jpg binary
+*.jar binary
+*.keystore binary
+*.jks binary
